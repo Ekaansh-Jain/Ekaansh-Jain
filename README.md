@@ -2,7 +2,7 @@
 
 I build multi-agent LLM systems and applied ML, mostly things that have to work outside a notebook.
 
-[ekaanshjain.site](https://ekaanshjain.site) · [LinkedIn](https://www.linkedin.com/in/ekaansh-jain13) · [Email](mailto:ekaanshofficial13@gmail.com)
+[ekaanshjain.site](https://ekaanshjain.site) ·  · [Email](mailto:ekaanshofficial13@gmail.com)
 
 ### Hackathons
 
