@@ -10,4 +10,4 @@
 - **3rd**, Societe Generale iHackMyPlace 2026: Nexus AML, an investigation agent for flagged accounts with ~5x fewer false positives.
 
 
-
+OSS Contributer
